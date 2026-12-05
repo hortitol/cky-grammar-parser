@@ -1,0 +1,119 @@
+ng G1
+S 3
+S -> AB | a .
+A -> b .
+B -> c .
+
+ng G2
+S 3
+S -> AB .
+A -> a .
+B -> b .
+
+ng GAMB
+S 5
+S -> AB | CD .
+A -> a .
+B -> b .
+C -> a .
+D -> b .
+
+ng GDIFF
+S 2
+S -> SS | a .
+A -> b .
+
+ng GEPS
+S 1
+S -> eps .
+
+ng G3
+S 5
+S -> AB | CD | CB | SS .
+A -> BC | a .
+B -> SC | b .
+C -> DD | b .
+D -> BA .
+
+lg
+p G1 a
+p G1 bc
+p G1 bb
+p G1 eps
+p G2 ab
+p G2 a
+p GAMB ab
+p GAMB a
+p GDIFF a
+p GDIFF aa
+p GDIFF aaa
+p GDIFF b
+p GEPS eps
+p GEPS a
+p G3 abbbbbb
+p G3 aaaaa
+p NO_EXIS a
+
+ng G1
+S 1
+S -> a .
+
+ng GINC_1
+s 1
+s -> a .
+
+p GINC_1 a
+
+ng GINC
+S 1
+S -> ABC .
+
+p GINC abc
+
+ng GINC_2
+S 1
+S -> aB .
+
+p GINC_2 ab
+
+ng GINC_EPS
+S 2
+S -> AB .
+A -> eps .
+
+p GINC_EPS eps
+
+ng GINC_EPS2
+S 2
+S -> eps .
+A -> SB .
+
+p GINC_EPS2 eps
+
+lg
+
+instr_desc arg1 arg2
+
+
+ng GILOVE
+S 14
+S -> XY .
+X -> MN .
+M -> AB .
+A -> i .
+B -> l .
+N -> CD .
+C -> o .
+D -> v .
+Y -> EF .
+E -> e .
+F -> GH .
+G -> p .
+H -> JJ .
+J -> a .
+
+p GILOVE ilovepaa
+p GILOVE ilovepab
+
+
+fi

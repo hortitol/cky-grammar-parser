@@ -1,0 +1,132 @@
+ng_prob G1
+S 11
+S -> AX 0.5 | DY 0.3 | GW 0.2 .
+X -> BC 0.7 | BE 0.3 .
+Y -> EC 0.6 | EH 0.4 .
+W -> HC 0.65 | HE 0.35 .
+A -> a 0.8 | b 0.2 .
+D -> a 0.7 | c 0.3 .
+G -> a 0.9 | b 0.1 .
+B -> b 0.8 | c 0.2 .
+E -> b 0.6 | d 0.4 .
+H -> b 0.5 | c 0.5 .
+C -> c 0.75 | b 0.25 .
+
+ng_prob G2
+S 13
+S -> AB 0.55 | CD 0.45 .
+A -> EF 0.6 | IJ 0.4 .
+B -> GH 0.7 | KL 0.3 .
+C -> IJ 0.65 | EF 0.35 .
+D -> GH 0.5 | KL 0.5 .
+E -> a 0.7 | b 0.3 .
+F -> b 0.8 | a 0.2 .
+I -> a 0.6 | c 0.4 .
+J -> b 0.9 | d 0.1 .
+G -> c 0.75 | d 0.25 .
+H -> d 0.8 | c 0.2 .
+K -> c 0.6 | b 0.4 .
+L -> d 0.7 | a 0.3 .
+
+ng_prob G3
+S 11
+S -> eps 0.1 | AX 0.55 | DY 0.35 .
+X -> PQ 0.65 | RE 0.35 .
+Y -> RQ 0.6 | PQ 0.4 .
+P -> BC 0.7 | BE 0.3 .
+R -> EC 0.6 | BC 0.4 .
+A -> a 0.75 | b 0.25 .
+D -> a 0.6 | c 0.4 .
+B -> b 0.7 | a 0.3 .
+E -> b 0.65 | d 0.35 .
+C -> c 0.8 | b 0.2 .
+Q -> c 0.9 | b 0.1 .
+
+ng_prob G_noFNC
+S 2
+S -> eps 0.1 | A 0.55 .
+A -> ab 1 .
+
+ng G4
+S 1
+S -> a .
+
+lg
+p_prob G1 bbc
+p_prob G1 adc
+p_prob G1 eps
+p_prob G2 abcd
+p_prob G2 abcc
+p_prob G2 ab
+p_prob G3 eps
+p_prob G3 abbc
+p_prob G3 abcc
+p_prob G3 b
+p G1 bbc
+p_prob G4 a
+
+ng_prob G1
+S 1
+S -> a 1.0 .
+
+ng_prob G_INC
+S 1
+S -> a 0.3 | b 0.3 .
+
+p_prob G_INC a
+
+ng_prob G_INC2
+S 1
+S -> a 1.2 .
+
+ng_prob G_INC3
+S 1
+S -> a 0.3 .
+
+p_prob G_INC3 a
+
+ng_prob G_EPS_PROB_NO1
+S 2
+S -> eps 1 .
+A -> SS 1 .
+
+ng_prob G_EPS_PROB_NO2
+S 2
+S -> eps 0.5 .
+S -> eps 0.5 .
+
+ng_prob G_EPS_PROB_NO3
+S 2
+C -> eps 1 .
+S -> S 1 .
+
+ng_prob G_EPS_PROB_NO4
+S 2
+C -> a 1 .
+A -> CC 1 .
+
+p_prob G_EPS_PROB_NO4 aa
+
+
+ng_prob GILOVE_PROB
+S 14
+S -> XY 0.8 | AA 0.2 .
+X -> MN 0.9 | AB 0.1 .
+M -> AB 0.75 | AA 0.25 .
+A -> i 0.6 | a 0.4 .
+B -> l 0.75 | b 0.25 .
+N -> CD 0.85 | CC 0.15 .
+C -> o 0.8 | c 0.2 .
+D -> v 0.85 | d 0.15 .
+Y -> EF 0.8 | AG 0.2 .
+E -> e 0.9 | n 0.1 .
+F -> GH 0.9 | JJ 0.1 .
+G -> p 0.7 | q 0.3 .
+H -> JJ 0.7 | AA 0.3 .
+J -> a 0.6 | z 0.4 .
+
+p_prob GILOVE_PROB ilovepaa
+p_prob GILOVE_PROB ilovepab
+
+
+fi

@@ -1,0 +1,148 @@
+nova_gramatica_no_fnc G_UNITARIA
+S 4
+S -> A .
+A -> B .
+B -> b .
+C -> c .
+
+nova_gramatica_no_fnc G_MIXTA
+S 2
+S -> aB .
+B -> b .
+
+nova_gramatica_no_fnc G_DIRECTA
+S 1
+S -> ab .
+
+nova_gramatica_no_fnc G_LLARGA
+S 4
+S -> ABC .
+A -> a .
+B -> b .
+C -> c .
+
+nova_gramatica_no_fnc G_COMB
+S 3
+S -> aBC .
+B -> b .
+C -> c .
+
+nova_gramatica_no_fnc G_FINAL 
+S 6 
+S -> A | aBC | de . 
+A -> B . 
+B -> b .
+C -> c . 
+D -> bC . 
+E -> ABC .
+
+nova_gramatica_no_fnc GEPS_1
+S 1
+S -> eps .
+
+ng GEPS
+S 1
+S -> eps .
+
+lg
+
+p G_UNITARIA b
+p G_UNITARIA c
+p G_UNITARIA eps
+
+p G_MIXTA ab
+p G_MIXTA b
+p G_MIXTA a
+
+p G_DIRECTA ab
+p G_DIRECTA a
+p G_DIRECTA b
+
+p G_LLARGA abc
+p G_LLARGA ab
+p G_LLARGA a
+
+p G_COMB abc
+p G_COMB bc
+p G_COMB ac
+
+p G_FINAL b 
+p G_FINAL abc 
+p G_FINAL de 
+p G_FINAL bc 
+p G_FINAL ab 
+p G_FINAL eps
+
+p GEPS eps
+
+
+nova_gramatica_no_fnc G_ERR_SUBST
+S 26
+S -> aA .
+A -> a .
+B -> b .
+C -> c .
+D -> d .
+E -> e .
+F -> f .
+G -> g .
+H -> h .
+I -> i .
+J -> j .
+K -> k .
+L -> l .
+M -> m .
+N -> n .
+O -> o .
+P -> p .
+Q -> q .
+R -> r .
+T -> t .
+U -> u .
+V -> v .
+W -> w .
+X -> x .
+Y -> y .
+Z -> z .
+
+nova_gramatica_no_fnc G_ERR_BIN
+S 26
+S -> ABC .
+A -> a .
+B -> b .
+C -> c .
+D -> d .
+E -> e .
+F -> f .
+G -> g .
+H -> h .
+I -> i .
+J -> j .
+K -> k .
+L -> l .
+M -> m .
+N -> n .
+O -> o .
+P -> p .
+Q -> q .
+R -> r .
+T -> t .
+U -> u .
+V -> v .
+W -> w .
+X -> x .
+Y -> y .
+Z -> z .
+
+nova_gramatica_no_fnc GILOVE_NOFNC
+S 5
+S -> ABCD .
+A -> il .
+B -> ov .
+C -> ep .
+D -> aa .
+
+p GILOVE_NOFNC ilovepaa
+p GILOVE_NOFNC ilovepab
+
+fi
