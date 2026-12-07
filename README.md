@@ -16,7 +16,7 @@ The project is divided into three progressive modules:
 
 ## Authors
 
-- **Uriel Gil Palma**
+- [**Uriel Gil Palma**](https://github.com/urielopp)
 - **Hugo Ortí Toledo**
 
 ## Repository Structure
